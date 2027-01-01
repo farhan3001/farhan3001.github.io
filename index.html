@@ -1,421 +1,442 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-		<title>Muhammad Farhan</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-	</head>
-	<body class="is-preload">
+<!doctype html>
+<!--
+  Portfolio Website Template by CodeWithSky
+  https://codewithsky.com/website-templates/
+  Free to use · MIT License · © 2026 CodeWithSky
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Muhammad Farhan Simatupang — Software Engineer</title>
+    <meta
+      name="description"
+      content="Muhammad Farhan Simatupang is a software engineer in Jakarta working on payment systems and telemedicine apps."
+    />
+    <meta name="author" content="Muhammad Farhan Simatupang" />
+    <meta name="generator" content="CodeWithSky Templates" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)" />
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+    <!-- Canonical + social links: replace the URLs with your own domain -->
+    <link rel="canonical" href="https://farhan3001.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Muhammad Farhan Simatupang" />
+    <meta property="og:title" content="Muhammad Farhan Simatupang — Software Engineer" />
+    <meta
+      property="og:description"
+      content="Muhammad Farhan Simatupang is a software engineer in Jakarta working on payment systems and telemedicine apps."
+    />
+    <meta property="og:url" content="https://farhan3001.github.io/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Muhammad Farhan Simatupang — Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Muhammad Farhan Simatupang is a software engineer in Jakarta working on payment systems and telemedicine apps."
+    />
 
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
+    <link rel="icon" href="favicon-mfs.svg" type="image/svg+xml" />
 
-							<!-- Header -->
-								<header id="header">
-									<a href="index.html" class="logo"><strong>Muhammad Farhan Simatupang</strong> Portfolio</a>
-									<ul class="icons">
-										<li><a href="tel:+6281385075398" class="icon solid fa-phone"><span class="label">Phone</span></a></li>
-										<li><a href="mailto:farhansimatupang@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-										<li><a href="https://www.linkedin.com/in/muhammadfarhansimatupang/" class="icon brands fa-linkedin"><span class="label">Linkedin</span></a></li>
-										<li><a href="https://github.com/farhan3001" class="icon brands fa-github"><span class="label">Github</span></a></li>
-									</ul>
-								</header>
+    <!-- Set the theme before the page paints, so there is no flash of the wrong theme -->
+    <script>
+      (function () {
+        var d = document.documentElement,
+          t = null;
+        try {
+          t = localStorage.getItem("theme");
+        } catch (e) {}
+        if (t !== "light" && t !== "dark")
+          t =
+            window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light";
+        d.setAttribute("data-theme", t);
+        d.classList.add("js");
+      })();
+    </script>
 
-							<!-- Banner -->
-								<section id="banner">
-									<div class="content">
-										<header>
-											<h1>Hello, my name is Muhammad Farhan Simatupang</h1>
-											<p>Here is a brief introduction of me.</p>
-											<!-- <br /> -->
-										</header>
+    <!-- Fonts: Sora (headings) + Inter (body). Loaded without blocking the page. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Sora:wght@600;700&amp;display=optional"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <noscript
+      ><link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Sora:wght@600;700&amp;display=optional"
+    /></noscript>
 
-										<p></p>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-										<body>
-											<p>Software Developer with expertise in building secure payment systems, asset management platforms, 
-												and digital travel solutions. Specializes in end-to-end development of scalable applications, 
-												from mobile interfaces to backend services, with a strong emphasis on reliability, security, and 
-												performance optimization. A collaborative team player in agile environments, focused on debugging 
-												complex workflows, enhancing technical workflows, and delivering maintainable solutions for business-critical 
-												operations. Combines technical precision with product-oriented thinking to develop solutions that 
-												meet both engineering standards and operational requirements.
-											</p>
-										</body>
-										
-										
-										<ul class="actions">
-											<li><a href="https://drive.google.com/file/d/19IVe9ce5kjRxUuku4OSVu2eI7yqIDkZi/view?usp=sharing" class="button big">See my CV</a></li>
-										</ul>
-									</div>
-									<span class="image">
-										<img src="images/pic00.png" />
-									</span>
-								</section>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">MF</span>
+          <span>Farhan Simatupang</span>
+        </a>
 
-							<!-- Section -->
-								<section>
-									<header class="major">
-										<h2>Skills</h2>
-									</header>
+        <button
+          class="icon-btn menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          data-menu-toggle
+        >
+          <span class="sr-only">Open menu</span>
+          <svg
+            class="icon-menu"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg
+            class="icon-close"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
 
-									<div class="features">
-										<article>
-											<span class="icon solid fa-desktop"></span>
-											<div class="content">
-												<ul>
-													<h3><strong>Mobile Engineering (Android)</strong></h3>
-													<p>Android SDK, Android Life Cycles, MVVM, MVP, MVC, Retrofit, Dagger, Hilt</p>
-												</ul>
-												<ul>
-													<h3><strong>Backend Engineering</strong></h3>
-													<p>Databases, Cloud Services, Data Modelling, Data Security, RESTful API</p>
-												</ul>
-											</div>
-										</article>
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+          <!-- MENU: one <li> per section; href must match the section id -->
+          <ul class="nav-list">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
 
-										<article>
-											<span class="icon solid fa-code"></span>
-											<div class="content">
-												<!-- <h3><strong>Tools</strong></h3> -->
-												<ul>
-													<h3><strong>Programming Language</strong></h3>
-													<p>C, C#, Java, Python, Kotlin, Flutter (Dart), VueJS, ReactJS, Golang, Spring Boot Java</p>
-												</ul>
-												<ul>
-													<h3><strong>IDE Software</strong></h3>
-													<p>Visual Studio Code, Android Studio, IntelliJ, Spyder, PyCharm</p>
-												</ul>
-												<ul>
-													<h3><strong>Development Software</strong></h3>
-													<p>Git, GitHub, Bitbucket, Source Tree, Jira, Confluence, Braze, OpenVPN, Railway, GCP, Firebase</p>
-												</ul>
-												<ul>
-													<h3><strong>Database</strong></h3>
-													<p>MySQL, PostgreSQL, MongoDB, SQLLite, NoSQL, Firebase Cloud Storage, Firebase Database, Firebase Firestore</p>
-												</ul>
-											</div>
-										</article>
-									</div>
-								</section>
+        <button class="icon-btn theme-toggle" type="button" aria-pressed="false" data-theme-toggle>
+          <span class="sr-only">Dark mode</span>
+          <svg
+            class="icon-moon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+          </svg>
+          <svg
+            class="icon-sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+            />
+          </svg>
+        </button>
+      </div>
+    </header>
 
-
-							<!-- Section -->
-								<section>
-									<header class="major">
-										<h2>Experiences</h2>
-									</header>
-									<div class="post">
-										<article>
-											<span class="image object"><img src="images/Artajasa.png" alt="" /></span>
-											<div class="content">
-												<h3><strong>PT Artajasa Pembayaran Elektronis</strong></h3>
-												<p><em>Application Developer</em></p>
-												<p>May 2025 – Present</p>
-												<p>Contribute to the design, development, and optimization of software applications, ensuring high performance, reliability, and alignment with business objectives.</p>
-												<p><strong>Key Responsibilities:</strong></p>
-												<ul>
-													<li>Develop and maintain software solutions to enhance electronic transaction systems and business processes.</li>
-													<li>Collaborate with cross-functional teams to translate technical requirements into functional applications.</li>
-													<li>Participate in system analysis, coding, debugging, and troubleshooting to improve application efficiency.</li>
-													<li>Assist in documenting technical specifications, system architecture, and development processes.</li>
-													<li>Support testing and quality assurance to ensure solutions meet project standards and user expectations.</li>
-												</ul>
-											</div>
-
-											<div class="content">
-												<p><em>Junior System Analyst</em></p>
-												<p>July 2024 – May 2025</p>
-												<p>Contributed to the analysis and provided solutions for optimizing system processes, ensuring alignment with business needs and supporting effective project execution.</p>
-												<p><strong>Key Responsibilities:</strong></p>
-												<ul>
-													<li>Communicate effectively with cross-functional teams to align business functions with technical requirements.</li>
-													<li>Analyze key aspects and potential scenarios across various business projects to inform strategic decisions.</li>
-													<li>Deliver technical solutions to enhance electronic transaction processes and improve system efficiency.</li>
-													<li>Assist in documenting system requirements and project specifications to facilitate clarity and understanding among stakeholders.</li>
-													<li>Supervise the development and testing phases of technical solutions, ensuring quality and adherence to project specifications.</li>
-													<li>Participate in client stakeholder meetings to gather feedback and refine solutions, fostering collaboration and continuous improvement.</li>
-												</ul>
-											</div>
-										</article>
-										<p></p>
-										<article>
-										<article>
-											<span class="image object"><img src="images/QTI.png" alt="" /></span>
-											<div class="content">
-												<h3><strong>PT Quantus Telematika Indonesia (QTI)</strong></h3>
-												<p><em>Mobile Engineer</em></p>
-												<p>October 2023 – July 2024</p>
-												<p>Contributed to the development and maintenance of various Android applications focused on asset management, ensuring high-quality, scalable code and robust app architecture.</p>
-												<p><strong>Key Responsibilities:</strong></p>
-												<ul>
-													<li>Developed new features in QTI’s mobile application using Kotlin, leveraging MVVM architecture and Retrofit for reliable network operations.</li>
-													<li>Translated UI/UX designs into functional, responsive layouts in Android Studio XML.</li>
-													<li>Enhanced app maintainability by refactoring legacy code.</li>
-													<li>Created unit tests to ensure stability and performance.</li>
-													<li>Engaged in agile processes including sprint planning and cross-functional meetings, facilitating collaboration with UI/UX, backend, and product teams.</li>											
-													<li>Delivered progress updates in daily stand-ups, fostering team alignment and transparency.</li>
-												</ul>
-											</div>
-										</article>
-										<p></p>
-										<article>
-											<span class="image object"><img src="images/pegipegi.jpg" alt="" /></span>
-											<div class="content">
-												<h3><strong>PT Go Online Destinations (Pegipegi)</strong></h3>
-												<p><em>Android Developer TRIP (Tech Rookies Internship Program)</em></p>
-												<p>August 2022 – January 2023</p>
-												<p>Played a key role in the development and maintenance of Pegipegi’s online travel and booking Android application, focusing on delivering clean, sustainable code.</p>
-												<p><strong>Key Responsibilities:</strong></p>
-												<ul>
-													<li>Developed and enhanced features using Kotlin, with an MVP architecture, Retrofit, and Dagger frameworks for optimized app functionality.</li>
-													<li>Integrated up-to-date designs provided by the UI/UX team using Android Studio XML.</li>
-													<li>Improved app efficiency by refactoring outdated classes and code to align with modern architecture standards.</li>
-													<li>Developed and executed unit tests to maintain high-quality standards.</li>
-													<li>Actively participated in sprint planning and collaborative meetings across teams, contributing to discussions on upcoming feature requirements.</li>
-													<li>Actively participated in daily team stand up meetings reporting current task progress and work in general.</li>
-													<li>Engaged in pair programming sessions, mentoring, and biweekly progress discussions, promoting team skill development and knowledge-sharing.</li>
-												</ul>
-												<ul class="actions">
-													<li><a href="https://drive.google.com/file/d/126FFyXIOyT9Zihqj8CMnWCbuVPSvlRfV/view?usp=share_link" class="button big">Pegipegi Certificate</a></li>
-												</ul>
-											</div>
-										</article>
-										<p></p>
-										<article>
-											<span class="image object"><img src="images/campaign.jpg" alt="" /></span>
-											<div class="content">
-												<h3><strong>Campaign.com</strong></h3>
-												<p><em>Android Developer Intern</em></p>
-												<p>July 2022 – January 2023</p>
-												<p>Supported the development and maintenance of Campaign.com's Android mobile application, ensuring a user-centric and sustainable code structure.</p>
-												<p>Key Responsibilities:</p>
-												<ul>
-													<li>Developed core features using Java, utilizing MVC architecture and Retrofit for stable data connectivity.</li>
-													<li>Integrated UI/UX team designs to create intuitive, responsive user interfaces using Android Studio XML.</li>
-													<li>Linked backend functionalities to new feature developments, ensuring seamless user experiences.</li>
-													<li>Collaborated in sprint planning, aligning feature development with product goals.</li>
-													<li>Participated in tri-weekly team meetings to report current tasks progress and work in general.</li>
-													<li>Provided updates in regular team meetings and contributed to monthly progress and mentoring sessions, supporting team cohesion and growth.</li>
-												</ul>
-												<ul class="actions">
-													<li><a href="https://drive.google.com/file/d/1YjDg3TwfXrWDcechRBwUre9jfaz7hFul/view?usp=sharing" class="button big">Campaign Certificate</a></li>
-												</ul>
-											</div>
-										</article>
-									</div>
-								</section>	
-
-
-							<!-- Section -->
-								<section>
-									<header class="major">
-										<h2>Projects</h2>
-									</header>
-									<div class="posts">
-
-										<article>
-											<a class="image"><img src="images/pic02.jpg" alt="" /></a>
-											<h3><strong>Nyatet Usaha (Obselete)</strong></h3>
-											<p>October 2021 – December 2021</p>
-											<p><em>A web-based platform for storing notes and records of restaurant finances.</em></p>
-											<p>(Heroku has completely shut down it's free tier service, please contact me for further information of this project).</p>
-											<ul>
-												<li>Implemented the whole frontend design of the website using HTML and CSS.</li>
-												<li>Developed the backend of the web app using PostgreSQL as database.</li>
-												<li>Developed the feature and logic of the web app using Flask Python.</li>
-												<li>Integrated all of the backend and frontend components of the web app.</li>
-												<li>Tested the entire web app functions and features.</li>
-												<li>Created a fully functioned prototype of the web app.</li>
-											</ul>
-											<ul class="actions">
-												<li><a href="https://nyatetusaha-rpl.herokuapp.com/" class="button">See Prototype</a></li>
-											</ul>
-										</article>
-
-										<article>
-											<a class="image"><img src="images/pic01.jpg" alt="" /></a>
-											<h3><strong>KerjaKu</strong></h3>
-											<p>January 2022 – April 2022</p>
-											<p><em>Freelance Marketplace Application</em></p>
-											<ul>	
-												<li>Implemented the whole design of mobile app using XML in Android Studio.</li>
-												<li>Developed the backend of the application using Firebase.</li>
-												<li>Developed the feature and the logic of the app using Java native and MVC architecture.</li>
-												<li>Integrated the all of the backend and frontend components of the app</li>
-												<li>Tested and debugged the entire application functions and features.</li>
-												<li>Created a fully functioned prototype of the app.</li>
-											</ul>
-											<ul class="actions">
-												<li><a href="https://drive.google.com/file/d/1XADb0dpW-WRn4AMkysmaAk-9glJFFfN9/view?usp=sharing" class="button">See Prototype</a></li>
-											</ul>
-										</article>
-
-										<article>
-											<a class="image"><img src="images/pic03.jpg" alt="" /></a>
-											<h3><strong>BMI and Calorie Calculator</strong></h3>
-											<p>May 2022 – May 2022</p>
-											<p><em>Calculates the BMI and calorie intake of person based on their height, age, gender, weight, and physical activity</em></p>
-											<ul>
-												<li>Implemented the design of the app using XML in Android Studio.</li>
-												<li>Developed the application features using Kotlin Native and MVC architecture.</li>
-												<li>Tested the entire application functions and features.</li>
-												<li>Created a fully functioned prototype of the app.</li>
-											</ul>
-											<ul class="actions">
-												<li><a href="https://drive.google.com/file/d/1sL0m_j8_mVXXFDX-eJ-pJF37SgUOAlDh/view?usp=sharing" class="button">See Prototype</a></li>
-											</ul>
-										</article>
-										
-										<article>
-											<a class="image"><img src="images/pic04.jpg" alt="" /></a>
-											<h3><strong>My Todo</strong></h3>
-											<p>June 2022 – June 2022</p>
-											<p><em>A todo list web app</em></p>
-											<ul>
-												<li>Implemented the whole frontend design using HTML and CSS.</li>
-												<li>Developed the web application features using VueJS and it's backend using Firebase as database.</li>
-												<li>Integrated all of the backend and frontend components of web app.</li>
-												<li>Host web app in Firebase Hosting.</li>
-												<li>Tested and debugged the entire application functions and features.</li>
-												<li>Created a fully functioned prototype of the app.</li>
-											</ul>
-											<ul class="actions">
-												<li><a href="https://my-app-3b12e.web.app/#/" class="button">See Prototype</a></li>
-											</ul>
-										</article>
-
-										<article>
-											<a class="image"><img src="images/pic12.jpg" alt="" /></a>
-											<h3><strong>E-Menu Backend Service</strong></h3>
-											<p>January 2023 – December 2023</p>
-											<p><em>Backend service for E-Menu mobile application with PostgreSQL as database and RESTful API developed using Golang</em></p>
-											<p>(Please contact me for further information regarding the endpoints used in the backend service).</p>
-											<ul>
-												<li>Created the database structure for storing user data, and restaurants data (including restaurants menu, rating, and orders).</li>
-												<li>Developed a total of 34 RESTful API endpoints using Golang as a full backend service connected to PostgreSQL database.</li>
-												<li>Deployed the entire backend service in Railway service.</li>
-												<li>Tested the entire backend services.</li>
-												<li>Created a fully functioned prototype of the backend service.</li>
-											</ul>
-											<ul class="actions">
-												<li><a href="https://e-menu-ta-backend.up.railway.app/" class="button">See Prototype</a></li>
-											</ul>
-										</article>
-
-										<article>
-											<a class="image"><img src="images/pic13.jpg" alt="" /></a>
-											<h3><strong>Game Review App</strong></h3>
-											<p>August 2023 – August 2023</p>
-											<p><em>A Game Review application that presents a set of best-selling, popular, and newly released games from the past year (2022) and the current year (2023) using the RAWG free API for game data.</em></p>
-											<ul>
-												<li>Implemented the whole frontend design of the mobile app using XML in Android Studio.</li>
-												<li>Developed the application logic using Kotlin native with MVVM architecture and dependency injection.</li>
-												<li>Integrated the application with RESTful API using retrofit library</li>
-												<li>Tested and debugged the entire application functions and features.</li>
-												<li>Created a fully functioned prototype of the app.</li>
-											</ul>
-											<ul class="actions">
-												<li><a href="https://drive.google.com/file/d/14U5bhf4t1jEeIKmAeZaQtx3cDtuBdRlJ/view?usp=sharing" class="button">See Prototype</a></li>
-											</ul>
-										</article>
-									</div>
-								</section>
-
-							<!-- Section -->
-								<section>
-									<header class="major">
-										<h2>Education</h2>
-									</header>
-									<div class="features">
-										<article>
-											<span class="icon solid fa-school"></span>
-											<div class="content">
-												<h3><strong>Institut Teknologi Bandung</strong></h3>
-												<p><strong><em>Information System and Technology</em></strong></p>
-												<p><strong>GPA: 2.85</strong></p>
-												<p>Coursework:</p>
-												<ul>
-													<li>Programming Fundamentals, Algorithm and Data Structure,</li>
-													<li>Computer Architecture and Systems, Object Oriented Programming,</li>
-													<li>Database Modeling, Database Management,</li>
-													<li>Integrated System Technology, Embedded System,</li>
-													<li>Probability & Statistics, AI for Business</li>
-													<li>Human & Somputer Interactions, Multimedia Systems</li>
-													<li>IST Engineering, Software Engineering, Mobile Platform & Application Development</li>
-													<li>Information Technology Audit, Information Security</li>
-												</ul>
-											</div>
-										</article>
-										
-									</div>
-								</section>
-
-							 <!-- Section -->
-								<section>
-									<header class="major">
-										<h2>Organization Experience</h2>
-									</header>
-									<div class="features">
-										<article>
-											<span class="icon solid fa-sitemap"></span>
-											<div class="content">
-												<h3>Himpunan Mahasiswa Informatika (HMIF)</h3>
-												<p><em>Senator Staff - Social and Political Issues Division.</em></p>
-												<p>April 2021 – August 2022</p>
-												<p>HMIF ITB is an organization consisting of ITB students with field studies in informatics.</p>
-												<ul>
-													<li>Discussed hot topics related to social and political issues with other staff member.</li>
-													<li>Supported the HMIF election hearing to ensure the hearing goes smoothly.</li>
-												</ul>
-											</div>
-										</article>
-										<article>
-											<span class="icon solid fa-rocket"></span>
-											<div class="content">
-												<h3>ASSISTS ITB</h3>
-												<p><em>Human Resource.</em></p>
-												<p>April 2021 – September 2022</p>
-												<p>ASSISTS ITB is an organization inside Information System Technology (STI).</p>
-												<ul>
-													<li>Made relations across STI students.</li>
-													<li>Created fun, safe, and relaxing online environment for students to study, socialize, and communicate.</li>
-													<li>Gathered students usable data for socialize activities.</li>
-												</ul>
-											</div>
-										</article>
-										<article>
-											<span class="icon solid fa-graduation-cap"></span>
-											<div class="content">
-												<h3>Wisuda Oktober HMIF </h3>
-												<p><em>Content Creator Staff.</em></p>
-												<p>August 2021 – October 2021</p>
-												<p>Wisuda Oktober is a ceremony held by HMIF organization to congratulate fresh graduate members of HMIF.</p>
-												<ul>	
-													<li>Designed posters for Wisuda Oktober ceremony.</li>
-													<li>Designed background photo for a video conference ceremony</li>
-												</ul>
-											</div>
-										</article>
-									</div>
-								</section>
-						</div>
-					</div>
-
-				
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+    <main id="main">
+      <!-- INTRO -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Software Engineer · Jakarta, Indonesia</p>
+            <h1 class="hero-title">
+              Hi, I’m Farhan. I build <span class="accent-text">backend systems</span> and mobile
+              apps.
+            </h1>
+            <p class="hero-intro">
+              Backend and Android developer, primarily in digital payments and telemedicine.
+              Currently developing payment middleware at Artajasa and MIoT-integrated Android apps
+              at Cexup.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#work">View work</a
+              ><a class="btn btn-ghost" href="#contact">Contact me</a>
+            </div>
+            <!-- STATS: update these by hand -->
+            <ul class="hero-meta">
+              <li><strong>3+</strong><span>years professional experience</span></li>
+              <li><strong>5</strong><span>companies, incl. internships</span></li>
+            </ul>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-photo">
+              <img src="images/pic00.png" alt="Portrait of Muhammad Farhan Simatupang" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ===== PROJECTS: to add one, copy a whole <article> ... </article> (see README.md) ===== -->
+      <section class="section" id="work">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Projects</p>
+            <h2>That I work on</h2>
+          </div>
+          <div class="grid grid-2">
+            <article class="card project-card reveal">
+              <div class="project-body">
+                <p class="project-cat">Payments · Artajasa</p>
+                <h3>Bill Payment Microsite</h3>
+                <p>
+                  Backend middleware, configurable for each bank or wallet partner, for mobile data,
+                  electricity tokens and game vouchers. Payments follow the SNAP standard.
+                </p>
+                <ul class="tag-list" aria-label="Built with">
+                  <li>Golang</li>
+                  <li>PostgreSQL</li>
+                  <li>Redis</li>
+                  <li>SNAP</li>
+                  <li>JWT</li>
+                </ul>
+              </div>
+            </article>
+            <article class="card project-card reveal">
+              <div class="project-body">
+                <p class="project-cat">Payments · Artajasa</p>
+                <h3>QR Cross-Border Payments</h3>
+                <p>
+                  Lets Indonesians abroad pay by scanning a local QR code with a partner banking or
+                  wallet app, without juggling apps or currency transfers.
+                </p>
+                <ul class="tag-list" aria-label="Built with">
+                  <li>SVIP</li>
+                  <li>PostgreSQL</li>
+                  <li>Oracle</li>
+                  <li>ISO / JSON / XML</li>
+                </ul>
+              </div>
+            </article>
+            <article class="card project-card reveal">
+              <div class="project-body">
+                <p class="project-cat">Healthcare · Cexup</p>
+                <h3>Medical Clinic App</h3>
+                <p>
+                  Connects medical IoT devices for patient screening and records, including
+                  pre-eclampsia risk detection through pregnancy.
+                </p>
+                <ul class="tag-list" aria-label="Built with">
+                  <li>Kotlin</li>
+                  <li>Jetpack Compose</li>
+                  <li>RoomDB</li>
+                  <li>MIoT</li>
+                </ul>
+              </div>
+            </article>
+            <article class="card project-card reveal">
+              <div class="project-body">
+                <p class="project-cat">Healthcare · Cexup</p>
+                <h3>Patient App</h3>
+                <p>
+                  The patient companion: examination results, medical records, doctor consultations
+                  and health monitoring.
+                </p>
+                <ul class="tag-list" aria-label="Built with">
+                  <li>Kotlin</li>
+                  <li>Jetpack Compose</li>
+                  <li>Room</li>
+                </ul>
+              </div>
+            </article>
+            <article class="card project-card reveal">
+              <div class="project-body">
+                <p class="project-cat">Mobile Banking · Artajasa</p>
+                <h3>Mobile Banking App</h3>
+                <p>A full-stack demo, covering both mobile app and backend that Artajasa uses to showcase its fraud detection services.</p>
+                <ul class="tag-list" aria-label="Built with">
+                  <li>Flutter</li>
+                  <li>Android</li>
+                  <li>PostgreSQL</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- ===== EXPERIENCE AND EDUCATION: one <li> per entry, newest first ===== -->
+      <section class="section section-alt" id="experience">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Background</p>
+            <h2>Experience &amp; education</h2>
+          </div>
+          <ol class="timeline reveal">
+            <li>
+              <span class="timeline-date">Jul 2024 — Present</span>
+              <h3>Junior Application Developer · Junior System Analyst</h3>
+              <p class="timeline-org">PT Artajasa Pembayaran Elektronis</p>
+              <p>Payment middleware, QR cross-border integration and system analysis.</p>
+            </li>
+            <li>
+              <span class="timeline-date">May 2025 — Present</span>
+              <h3>Android Developer (Freelance)</h3>
+              <p class="timeline-org">PT Tele Cexup Indonesia</p>
+              <p>Telemedicine applications integrated with medical IoT devices.</p>
+            </li>
+            <li>
+              <span class="timeline-date">Oct 2023 — Jul 2024</span>
+              <h3>Mobile Engineer</h3>
+              <p class="timeline-org">PT Quantus Telematika Indonesia</p>
+              <p>Android features for asset management, using Kotlin and MVVM.</p>
+            </li>
+            <li>
+              <span class="timeline-date">Aug 2022 — Jan 2023</span>
+              <h3>Android Developer Intern</h3>
+              <p class="timeline-org">PT Go Online Destinations (Pegipegi)</p>
+              <p>Online travel booking features, using Kotlin and MVP.</p>
+            </li>
+            <li>
+              <span class="timeline-date">Jul 2022 — Jan 2023</span>
+              <h3>Android Developer Intern</h3>
+              <p class="timeline-org">Campaign.com</p>
+              <p>Core features for a social impact app, using Java and MVC.</p>
+            </li>
+            <li>
+              <span class="timeline-date">Aug 2019 — Apr 2024</span>
+              <h3>Information System and Technology</h3>
+              <p class="timeline-org">Institut Teknologi Bandung</p>
+              <p>Undergraduate studies.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <!-- ===== SKILLS: one <li> per skill, one <div class="skill-group"> per category ===== -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Tech stack</p>
+            <h2>Skills &amp; tools</h2>
+          </div>
+          <div class="skills-grid">
+            <div class="skill-group reveal">
+              <h3>Languages</h3>
+              <ul class="skill-list">
+                <li>Golang</li>
+                <li>Kotlin</li>
+                <li>Java</li>
+                <li>Python</li>
+                <li>C</li>
+                <li>C#</li>
+                <li>Dart</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Frameworks</h3>
+              <ul class="skill-list">
+                <li>Jetpack Compose</li>
+                <li>Flutter</li>
+                <li>Spring Boot</li>
+                <li>VueJS</li>
+                <li>ReactJS</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Standards &amp; formats</h3>
+              <ul class="skill-list">
+                <li>SNAP</li>
+                <li>QRIS</li>
+                <li>JSON Web Token (JWT)</li>
+                <li>ISO</li>
+                <li>JSON</li>
+                <li>XML</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Databases</h3>
+              <ul class="skill-list">
+                <li>PostgreSQL</li>
+                <li>Oracle</li>
+                <li>MySQL</li>
+                <li>MongoDB</li>
+                <li>SQLite</li>
+                <li>Room DB</li>
+                <li>Redis</li>
+                <li>Firebase (Firestore, Database, Cloud Storage)</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Tools</h3>
+              <ul class="skill-list">
+                <li>SmartVista Integration Platform (SVIP)</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>GitLab</li>
+                <li>Bitbucket</li>
+                <li>Sourcetree</li>
+                <li>Jira</li>
+                <li>Confluence</li>
+                <li>GCP</li>
+                <li>Firebase</li>
+                <li>Railway</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Spoken languages</h3>
+              <ul class="skill-list">
+                <li>Indonesian (native)</li>
+                <li>English (fluent)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ===== CONTACT ===== -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="cta-band reveal">
+            <h2>Let’s talk.</h2>
+            <p>Reach me by email or LinkedIn.</p>
+            <a class="btn btn-light" href="mailto:farhansimatupang@gmail.com">Email me</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <ul class="social-links">
+          <li><a href="https://github.com/farhan3001">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/muhammadfarhansimatupang/">LinkedIn</a></li>
+          <li><a href="mailto:farhansimatupang@gmail.com">Email</a></li>
+        </ul>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span data-year>2026</span> Muhammad Farhan Simatupang</p>
+        <p class="credit">
+          Template by <a href="https://codewithsky.com/website-templates/">CodeWithSky</a>
+        </p>
+      </div>
+    </footer>
+    <script src="assets/js/portfolio.js" defer></script>
+  </body>
 </html>
