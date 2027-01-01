@@ -188,6 +188,31 @@
           </div>
         </div>
       </section>
+      <!-- ===== COMPANY LOGOS: two images per company, one for each theme ===== -->
+      <section class="section companies" id="companies">
+        <style>
+          .companies { background: var(--bg); text-align: center; }
+          .companies h2 { color: var(--text); font-size: clamp(2rem, 5vw, 3rem); line-height: 1.3; letter-spacing: normal; padding: 0 0.15em; }
+          .companies p { color: var(--text-muted); font-size: 1.1rem; max-width: 900px; margin: 0 auto 3.5rem; }
+          .companies .logo-row { display: flex; flex-wrap: wrap; justify-content: space-around; align-items: center; gap: 2.5rem; list-style: none; margin: 0; padding: 0; }
+          .companies .logo-row li { display: block; width: auto; height: auto; padding: 0; background: none; border: 0; }
+          .companies .logo-row img { display: block; width: auto; max-width: 160px; height: 90px; object-fit: contain; }
+          .companies .logo-row .on-dark { display: none; }
+          [data-theme="dark"] .companies .logo-row .on-dark { display: block; }
+          [data-theme="dark"] .companies .logo-row .on-light { display: none; }
+        </style>
+        <div class="container">
+          <h2>Where I’ve worked</h2>
+          <p>Each team has taught me something new. I’m thankful to the companies that have shaped my experience as a software engineer.</p>
+          <ul class="logo-row">
+            <li><img class="on-light" src="images/logo-artajasa.png" alt="Artajasa" /><img class="on-dark" src="images/logo-artajasa-dark.png" alt="Artajasa" /></li>
+            <li><img class="on-light" src="images/logo-cexup.png" alt="Cexup" /><img class="on-dark" src="images/logo-cexup-dark.png" alt="Cexup" /></li>
+            <li><img class="on-light" src="images/logo-qti.png" alt="Quantus Telematika Indonesia" /><img class="on-dark" src="images/logo-qti-dark.png" alt="Quantus Telematika Indonesia" /></li>
+            <li><img class="on-light" src="images/logo-pegipegi.png" alt="Pegipegi" /><img class="on-dark" src="images/logo-pegipegi-dark.png" alt="Pegipegi" /></li>
+            <li><img class="on-light" src="images/logo-campaign.png" alt="Campaign.com" /><img class="on-dark" src="images/logo-campaign-dark.png" alt="Campaign.com" /></li>
+          </ul>
+        </div>
+      </section>
       <!-- ===== PROJECTS: to add one, copy a whole <article> ... </article> (see README.md) ===== -->
       <section class="section" id="work">
         <div class="container">
