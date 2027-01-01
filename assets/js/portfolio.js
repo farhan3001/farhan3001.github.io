@@ -35,7 +35,7 @@
     themeToggle.addEventListener('click', function () {
       var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       applyTheme(next);
-      try { localStorage.setItem('theme', next); } catch (e) { /* storage blocked: ignore */ }
+      // try { localStorage.setItem('theme', next); } catch (e) { /* storage blocked: ignore */ }
     });
 
     // Follow the operating system setting until the visitor picks a theme.
@@ -49,6 +49,7 @@
       if (media.addEventListener) media.addEventListener('change', onSystemChange);
     }
   }
+
 
   /* ------------------------------------------------------------------
      2. Mobile menu — button toggles aria-expanded, Esc closes it
